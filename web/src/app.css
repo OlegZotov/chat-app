@@ -1,0 +1,270 @@
+html,
+body {
+	height: 100%;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family:
+		system-ui,
+		-apple-system,
+		BlinkMacSystemFont,
+		'Segoe UI',
+		sans-serif;
+	background: #f3f4f6;
+	color: #111827;
+}
+
+/* Общий контейнер, который ограничивает ширину в 60% и центрирует контент */
+.container-60 {
+	width: 60%;
+	margin: 0 auto;
+}
+
+/* Layout для внутренних страниц */
+
+.app-root {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+.app-header {
+	background: #ffffff;
+	border-bottom: 1px solid #e5e7eb;
+	padding: 12px 0;
+}
+
+.app-main {
+	flex: 1;
+	padding: 24px 0;
+}
+
+/* Внутренний контент шапки */
+
+.app-header-inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.app-nav {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.app-nav a {
+	text-decoration: none;
+	color: #2563eb;
+}
+
+.app-nav a:hover {
+	text-decoration: underline;
+}
+
+.app-welcome {
+	margin-right: 24px;
+}
+
+/* Примитивная кнопка */
+
+button {
+	font: inherit;
+	padding: 6px 12px;
+	border-radius: 6px;
+	border: 1px solid #d1d5db;
+	background: #ffffff;
+	cursor: pointer;
+}
+
+button:hover {
+	background: #f3f4f6;
+}
+
+.text-error {
+	color: #ef4444;
+}
+
+/* Auth layout: центрируем форму по экрану */
+
+.auth-root {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.auth-card {
+	width: 100%;
+	max-width: 400px;
+	background: #ffffff;
+	padding: 24px;
+	border-radius: 12px;
+	box-shadow: 0 2px 4px rgba(15, 23, 42, 0.08);
+}
+
+.auth-card h1 {
+	margin-top: 0;
+	margin-bottom: 16px;
+}
+
+.auth-card form {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.auth-card label {
+	display: flex;
+	flex-direction: column;
+	font-size: 14px;
+	gap: 4px;
+}
+
+.auth-card input {
+	font: inherit;
+	padding: 6px 8px;
+	border-radius: 6px;
+	border: 1px solid #d1d5db;
+}
+
+/* Общий “блок страницы” */
+
+.section-card {
+	background: #ffffff;
+	border-radius: 12px;
+	border: 1px solid #e5e7eb;
+	padding: 20px;
+	box-shadow: 0 2px 4px rgba(15, 23, 42, 0.06);
+}
+
+.section-card h1 {
+	margin: 0 0 16px 0;
+	font-size: 20px;
+}
+
+/* Вертикальные списки элементов (чаты, пользователи) */
+
+.item-list {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.item-row {
+	padding: 8px 10px;
+	border-radius: 8px;
+	border: 1px solid #e5e7eb;
+	background: #ffffff;
+	display: flex;
+	flex-direction: column;
+	cursor: pointer;
+}
+
+.item-row:hover {
+	background: #f9fafb;
+}
+
+.item-row-title {
+	font-weight: 500;
+	font-size: 14px;
+}
+
+.item-row-meta {
+	font-size: 12px;
+	color: #6b7280;
+	margin-top: 2px;
+}
+
+.load-more-row {
+	margin-top: 16px;
+	display: flex;
+	justify-content: center;
+}
+
+/* Блок сообщений в чате */
+
+.chat-section {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.chat-message-row {
+	display: flex;
+	width: 100%;
+}
+
+.chat-messages-box {
+	max-height: 400px;
+	overflow-y: auto;
+	padding: 8px;
+	border-radius: 8px;
+	border: 1px solid #e5e7eb;
+	background: #f9fafb;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.chat-message {
+	max-width: 70%;
+	padding: 6px 10px;
+	border-radius: 8px;
+	border: 1px solid #e5e7eb;
+	background: #ffffff;
+	font-size: 14px;
+}
+
+.chat-message-meta {
+	font-size: 11px;
+	color: #6b7280;
+	margin-top: 2px;
+}
+
+.chat-message-other {
+	align-self: flex-start;
+}
+
+.chat-message-own {
+	align-self: flex-end;
+	margin-left: auto;
+	background: #dbeafe;
+	border-color: #bfdbfe;
+}
+
+/* Форма отправки сообщения */
+
+.message-form {
+	display: flex;
+	gap: 8px;
+}
+
+.message-form input[type='text'],
+.message-form input:not([type]) {
+	flex: 1;
+	font: inherit;
+	padding: 6px 8px;
+	border-radius: 6px;
+	border: 1px solid #d1d5db;
+}
+
+.message-form button {
+	white-space: nowrap;
+}
+
+.chat-header-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.chat-header-row h1 {
+	margin: 0;
+}

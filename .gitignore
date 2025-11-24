@@ -1,0 +1,46 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# Logs
+*.log
+
+# Build artifacts
+dist/
+build/
+.svelte-kit/
+.output/
+.vercel/
+.netlify/
+.wrangler/
+coverage/
+.nyc_output/
+.vite/
+vite.config.*.timestamp-*
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Runtime data
+pids
+*.pid
+*.pid.lock
+
+# Editors and IDEs
+.idea/
+.vscode/*
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+tmp/
+temp/
+*.tmp

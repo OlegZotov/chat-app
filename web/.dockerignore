@@ -1,0 +1,30 @@
+# Node dependencies
+node_modules
+npm-debug.log*
+
+# Git metadata
+.git
+.gitignore
+
+# Build artifacts
+.svelte-kit
+build
+.output
+coverage
+dist
+.vercel
+.netlify
+.wrangler
+
+# Env files
+.env
+.env.*
+
+# Docker
+Dockerfile*
+docker-compose.yml
+.dockerignore
+
+# OS/editor
+.DS_Store
+.vscode

@@ -1,0 +1,19 @@
+{
+  "name": "chat-app-ops",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "docker compose up -d",
+    "dev:api": "docker compose up -d api",
+    "dev:web": "docker compose up -d web",
+    "down": "docker compose down",
+    "build:api": "docker compose run --rm api npm run build",
+    "build:web": "docker compose run --rm web npm run build",
+    "seed": "docker compose run --rm api sh -c \"npm run build && npm run seed:dev\"",
+    "lint:api": "docker compose run --rm api npm run lint",
+    "lint:web": "docker compose run --rm web npm run lint",
+    "test:api": "docker compose run --rm api npm test",
+    "test:api:e2e": "docker compose run --rm -e MONGODB_URI=mongodb://admin:password123@mongodb:27017/chat-app-test?authSource=admin api npm run test:e2e",
+    "test:web": "docker compose run --rm web npm run test"
+  }
+}
